@@ -111,3 +111,5 @@ TW_SCREEN_BLANK_ON_BOOT := true
 TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_USE_TOOLBOX := true
 TW_INCLUDE_REPACKTOOLS := true
+TARGET_RECOVERY_DEVICE_MODULES += android.hardware.boot@1.0-impl-wrapper bootctrl.trinket
+TW_USE_HARDWARE_BOOT := true
